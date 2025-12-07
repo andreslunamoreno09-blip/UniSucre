@@ -1,0 +1,619 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Barra Superior GOV.CO */
+.gov-bar {
+    background: #0066CC;
+    padding: 10px 0;
+}
+
+.gov-container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.gov-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.gov-emblem {
+    width: 0px;
+    height: 0px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0066CC;
+    font-weight: bold;
+}
+
+.gov-text {
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.search-wrapper {
+    flex: 1;
+    max-width: 500px;
+}
+
+.search-box {
+    background: white;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding: 10px 25px;
+    gap: 10px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+}
+
+.search-icon {
+    color: #0066CC;
+}
+
+.top-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.top-link {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.mineducacion-badge {
+    color:#0066CC;
+    padding: 1px 1px;
+    border-radius: 0px;
+}
+
+.badge-text {
+    color: #0066CC;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+/* Header */
+.main-header {
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 18px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.university-logo {
+    width: 60px;
+    height: 70px;
+    border: 3px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+.university-title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.main-navigation {
+    display: flex;
+    gap: 5px;
+    list-style: none;
+}
+
+.nav-item a {
+    color: #333;
+    text-decoration: none;
+    padding: 12px 15px;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.nav-item a:hover {
+    color: #0066CC;
+}
+
+/* Hero Slider */
+.hero-slider {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+    background: #e8e8e8;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.6s;
+    display: flex;
+    align-items: center;
+    padding: 0 120px;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.slide-1 {
+    background: linear-gradient(to right, rgba(230,230,230,0.5), rgba(240,240,240,0.3));
+}
+
+.slide-content {
+    max-width: 700px;
+}
+
+.inscripciones-box {
+    background: #F9F3D4;
+    padding: 45px 65px;
+    border-left: 12px solid #2F5F2F;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    margin-bottom: 15px;
+}
+
+.inscripciones-title {
+    font-size: 52px;
+    font-weight: 900;
+    color: #1a1a1a;
+    letter-spacing: 3px;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+.programa-bar {
+    background: #2F5F2F;
+    padding: 14px 35px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.programa-text {
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.info-box {
+    background: white;
+    padding: 35px 40px;
+    border-left: 12px solid #2F5F2F;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.info-text {
+    color: #444;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.ampliar-btn {
+    background: #000;
+    color: white;
+    padding: 16px 42px;
+    border-radius: 30px;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+/* Slide 2 */
+.slide-2 {
+    background: linear-gradient(135deg, #c0392b 0%, #e74c3c 100%);
+    justify-content: center;
+    text-align: center;
+}
+
+.convocatoria-content {
+    color: white;
+    max-width: 900px;
+}
+
+.convocatoria-tag {
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.convocatoria-title {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.convocatoria-subtitle {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.convocatoria-text {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Slide 3 */
+.slide-3 {
+    background: linear-gradient(135deg, #1565C0 0%, #0D47A1 100%);
+    justify-content: center;
+    text-align: center;
+}
+
+.noticias-content {
+    color: white;
+    max-width: 800px;
+}
+
+.noticias-tag {
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.noticias-title {
+    font-size: 52px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.noticias-text {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Controles Slider */
+.slider-controls {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 20;
+}
+
+.control-dot {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: white;
+    border: 2px solid white;
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+.control-dot.active {
+    background: transparent;
+    opacity: 1;
+}
+
+.arrow-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    cursor: pointer;
+    border: none;
+    z-index: 20;
+}
+
+.arrow-nav:hover {
+    background: rgba(0,0,0,0.7);
+}
+
+.arrow-left {
+    left: 15px;
+}
+
+.arrow-right {
+    right: 15px;
+}
+
+/* About Section */
+.about-section {
+    padding: 90px 60px;
+    background: white;
+    text-align: center;
+}
+
+.about-tag {
+    color: #F9A825;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    margin-bottom: 18px;
+}
+
+.about-title {
+    font-size: 44px;
+    color: #1B5E20;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.about-description {
+    max-width: 1150px;
+    margin: 0 auto 45px;
+    font-size: 16px;
+    line-height: 2;
+    color: #555;
+}
+
+.idioma-link {
+    background: #F9A825;
+    color: white;
+    padding: 14px 40px;
+    border-radius: 6px;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: 600;
+}
+
+/* Stats Section */
+.stats-section {
+    background: linear-gradient(135deg, #1565C0 0%, #0D47A1 100%);
+    padding: 70px 60px;
+}
+
+.stats-heading {
+    text-align: center;
+    color: white;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 60px;
+}
+
+.stats-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.stat-box {
+    text-align: center;
+    color: white;
+}
+
+.stat-value {
+    font-size: 62px;
+    font-weight: 800;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.stat-name {
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+/* Programs Section */
+.programs-section {
+    padding: 90px 60px;
+    background: #F5F5F5;
+}
+
+.programs-heading {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.programs-tag {
+    color: #F9A825;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    margin-bottom: 18px;
+}
+
+.programs-title {
+    font-size: 44px;
+    color: #1B5E20;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.programs-subtitle {
+    max-width: 1000px;
+    margin: 0 auto;
+    font-size: 16px;
+    color: #666;
+}
+
+.programs-grid {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px;
+}
+
+.faculty-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.faculty-card:hover {
+    transform: translateY(-10px);
+}
+
+.faculty-title {
+    background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%);
+    color: white;
+    padding: 28px 22px;
+    font-size: 19px;
+    font-weight: 600;
+    text-align: center;
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.faculty-programs {
+    padding: 28px 22px;
+}
+
+.programs-list {
+    list-style: none;
+}
+
+.programs-list li {
+    padding: 13px 0 13px 22px;
+    border-bottom: 1px solid #E0E0E0;
+    color: #444;
+    font-size: 15px;
+    position: relative;
+}
+
+.programs-list li:last-child {
+    border-bottom: none;
+}
+
+.programs-list li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: #1565C0;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: #212121;
+    color: white;
+    padding: 70px 60px 40px;
+}
+
+.footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+.footer-section h3 {
+    color: #F9A825;
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.footer-section p,
+.footer-section li {
+    color: #BDBDBD;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section a {
+    color: #BDBDBD;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    color: #F9A825;
+}
+
+.footer-copyright {
+    text-align: center;
+    padding-top: 35px;
+    border-top: 1px solid #424242;
+    color: #757575;
+}
+
+@media (max-width: 1200px) {
+    .main-navigation {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .gov-container {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+    .slide {
+        padding: 0 20px;
+    }
+    .inscripciones-box {
+        padding: 30px 40px;
+    }
+    .inscripciones-title {
+        font-size: 36px;
+    }
+    .stats-container {
+        flex-direction: column;
+    }
+}
